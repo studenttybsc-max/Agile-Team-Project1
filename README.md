@@ -13,3 +13,6 @@ collaboration and version control.
 ## Branching Strategy
 - main: stable code
 - feature branches: individual 
+|tools|technology|
+________________
+|java|eclips|
