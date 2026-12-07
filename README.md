@@ -11,7 +11,8 @@ collaboration and version control.
 - Agile Board
 - Markdown
 ## Branching Strategy
-- main: stable code
-- feature branches: individual 
+ main: stable code
+ feature branches: individual 
 |tools|technology|
+__
 |java|eclips|
