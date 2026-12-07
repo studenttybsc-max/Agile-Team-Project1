@@ -14,5 +14,4 @@ collaboration and version control.
 - main: stable code
 - feature branches: individual 
 |tools|technology|
---
 |java|eclips|
