@@ -12,4 +12,4 @@ collaboration and version control.
 - Markdown
 ## Branching Strategy
 - main: stable code
-- feature branches: individual features
+- feature branches: individual 
